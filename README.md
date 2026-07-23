@@ -1,2 +1,3 @@
 # DecoderDMR
-Decoder DMR per Android
+
+Milestone 0.1 skeleton.

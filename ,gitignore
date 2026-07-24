@@ -1,0 +1,17 @@
+build/
+
+.vscode/
+
+.idea/
+
+*.user
+
+*.obj
+
+*.o
+
+*.exe
+
+*.out
+
+*.log
